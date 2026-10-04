@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" fill="none" role="img" aria-label="Sweyam">
+  <style>
+    .wordmark { stroke: #172C2A; }
+    @media (prefers-color-scheme: dark) { .wordmark { stroke: #F3F7F5; } }
+  </style>
+      <circle cx="24" cy="24" r="22" fill="#123C36" />
+      <circle cx="24" cy="24" r="21" stroke="#55C7B0" stroke-width="1.5" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#D24A26" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#E3A92B" transform="rotate(45 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#D24A26" transform="rotate(90 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#E3A92B" transform="rotate(135 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#D24A26" transform="rotate(180 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#E3A92B" transform="rotate(225 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#D24A26" transform="rotate(270 24 24)" />
+      <path d="M24 18C19.5 14.5 20.5 11 24 8C27.5 11 28.5 14.5 24 18Z" fill="#E3A92B" transform="rotate(315 24 24)" />
+      <circle cx="24" cy="24" r="3" fill="#FFF2D8" />
+  <text x="58" y="34" fill="#123C36" font-family="'Anek Latin', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.025em">Sweyam</text>
+</svg>
